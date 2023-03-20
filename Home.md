@@ -35,7 +35,7 @@ To use the software, follow these steps:
 
 QA plots will appear for review. Close all the windows and it will generate `badrun.list`. It shows outlier runs and the reasons for their rejections.
 
-An example ROOT file and TProfile name file are provided in this repository. Try to run it with `python3 QA.py -i qahist.root -v QA_variables.list -o badrun.list`.
+An example ROOT file and TProfile name file are provided in this repository. Try to run it with `python3 QA.py -i qahist.root -v QA_variable.list -o badrun.list`.
 
 **When in double, run `python3 QA.py -h` to show all the available options.**
 
