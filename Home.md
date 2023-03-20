@@ -82,7 +82,7 @@ The default is +/- 5 SD from mean. To change the factor of SD, run `python3 QA.p
 
 The default is to weigh each run by their number of entries. To change this behavior, run `python3 QA.py -i <ROOT filename> -v <Text file> -o badrun.list`**`-w <weighting scheme>`**
 
-<weighting scheme> can only be "None" (each run is weighted equally), "invErr" (inverse of uncertainty) and "entries" (default). Check `python3 QA.py -h` when in doubt.
+\<weighting scheme\> can only be "None" (each run is weighted equally), "invErr" (inverse of uncertainty) and "entries" (default). Check `python3 QA.py -h` when in doubt.
 
 ### You modified badrun.list manually and you want to see how QA plots look like.
 
