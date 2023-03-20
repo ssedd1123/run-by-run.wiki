@@ -43,7 +43,7 @@ An example ROOT file and TProfile name file are provided in this repository. Try
 
 ### You want to get rid of all the "??" in the upper left hand side of the QA plots.
 
-You need to tell it what's the reaction system and beam energy. Run with `python3 QA.h -i <ROOT filename> -v <Text file> -o badrun.list `**`-e Au+Au -s 9.8** (assuming you are doing QA on Au + Au at sqrt(s_NN) = 9.8 GeV)
+You need to tell it what's the reaction system and beam energy. Run with `python3 QA.h -i <ROOT filename> -v <Text file> -o badrun.list `**`-e Au+Au -s 9.8`** (assuming you are doing QA on Au + Au at sqrt(s_NN) = 9.8 GeV)
 
 ### You want it to return rejected runs in STAR run ID.
 
