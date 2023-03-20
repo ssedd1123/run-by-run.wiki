@@ -41,10 +41,6 @@ An example ROOT file and TProfile name file are provided in this repository. Try
 
 ## Detailed Usage
 
-### You want to get rid of all the "??" in the upper left hand side of the QA plots.
-
-You need to tell it what's the reaction system and beam energy. Run with `python3 QA.py -i <ROOT filename> -v <Text file> -o badrun.list `**`-e Au+Au -s 9.8`** (assuming you are doing QA on Au + Au at sqrt(s_NN) = 9.8 GeV)
-
 ### You want it to return rejected runs in STAR run ID.
 
 If your low bin edges of TProfile do not correspond to STAR run ID (i.e. run ID that you can lookup on shift Log), you can supply a ID mapping file. It is a text file with a list of STAR run ID, each separated by line break, order of which aligns with bin number of runs in TProfile (i.e. first row of the text file is the STAR run ID for TProfile bin 1, second row for bin 2, etc.)
@@ -62,7 +58,7 @@ It forces ALL run ID to be labelled. It looks terrible from afar, especially if 
 Run the following command `python3 QA.py -i <ROOT filename> -v <Text file> -o badrun.list `**`--hideEdgeRuns`**
 
 
-### You do not want the QA plots to show up.
+### You do not want the QA plots to pop up.
 
 You can run it on batch mode with `python3 QA.py -i <ROOT filename> -v <Text file> -o badrun.list `**`--batch`**
 
@@ -78,7 +74,7 @@ Run the following command `python3 QA.py -i <ROOT filename> -v <Text file> -o ba
 
 All QA plots without the rejected points will be saved as \<name of TProfile\>_good.pdf.
 
-### You want to change the rejection range.
+### You want to change the rejection criteria.
 
 The default is +/- 5 SD from mean. To change the factor of SD, run `python3 QA.py -i <ROOT filename> -v <Text file> -o badrun.list`**`-rr <factor of SD>`**
 
@@ -93,3 +89,8 @@ The default is to weigh each run by their number of entries. To change this beha
 "plotRejection.py" is the QA plotting routine. "QA.py" imports plotting routine from that file, but "plotRejection.py" can be used stand alone. To do this, run `python3 plotRejection.py -i <ROOT filename> -v <Text file> -br badrun.list` 
 
 Check `python3 plotRejection.py -h` when in doubt.
+
+### You want to get rid of all the "??" in the upper left hand side of the QA plots.
+
+You need to tell it what's the reaction system and beam energy. Run with `python3 QA.py -i <ROOT filename> -v <Text file> -o badrun.list `**`-e Au+Au -s 9.8`** (assuming you are doing QA on Au + Au at sqrt(s_NN) = 9.8 GeV)
+
