@@ -70,13 +70,13 @@ You can run it on batch mode with `python3 QA.h -i <ROOT filename> -v <Text file
 
 Run the following command `python3 QA.h -i <ROOT filename> -v <Text file> -o badrun.list `**`--genPDF`**
 
-All QA plots will be saved as <name of TProfile>.pdf.
+All QA plots will be saved as \<name of TProfile\>.pdf.
 
 ### You want to see the QA plots with all the rejected points removed.
 
 Run the following command `python3 QA.h -i <ROOT filename> -v <Text file> -o badrun.list --genPDF`**`-pg`**
 
-All QA plots without the rejected points will be saved as <name of TProfile>_good.pdf.
+All QA plots without the rejected points will be saved as \<name of TProfile\>_good.pdf.
 
 ### You want to change the rejection range.
 
