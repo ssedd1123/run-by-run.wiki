@@ -37,7 +37,7 @@ QA plots will appear for review. Close all the windows and it will generate `bad
 
 An example ROOT file and TProfile name file are provided in this repository. Try to run it with `python3 QA.py -i qahist.root -v QA_variable.list -o badrun.list`.
 
-**When in double, run `python3 QA.py -h` to show all the available options.**
+**When in doubt, run `python3 QA.py -h` to show all the available options.**
 
 ## Detailed Usage
 
