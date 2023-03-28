@@ -25,6 +25,8 @@ The RECOMMENDED way (works across platforms):
 4.	Install the remining packages with `pip install pyfiglet`
 The environment is called “QA” in the example, but you can call it whatever you want. You need to run step 3 EVERY TIME you restart your terminal if you use the recommended way.
 
+If you are using "conda" or any other virtual environment, you can replace all "python3" with just "python" in the following sections. I just want user with older OS to be sure that they are using python3 instead of python2. 
+
 ## Basic Usage
 
 To use the software, follow these steps:
